@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-11-25T00:00:00Z",
+  "updated_at": "2026-11-30T00:00:00Z",
   "skills": [
     {
       "name": "pdf",
@@ -8,7 +8,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
       "description": "Read, create, and manipulate PDF documents",
       "category": "productivity",
-      "tags": ["pdf", "document", "extract", "merge"],
+      "tags": [
+        "pdf",
+        "document",
+        "extract",
+        "merge"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/pdf"
@@ -19,7 +24,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/docx",
       "description": "Create, read, and edit Word documents",
       "category": "productivity",
-      "tags": ["word", "document", "docx", "office"],
+      "tags": [
+        "word",
+        "document",
+        "docx",
+        "office"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/docx"
@@ -30,7 +40,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
       "description": "Create and manipulate Excel spreadsheets",
       "category": "productivity",
-      "tags": ["excel", "spreadsheet", "xlsx", "data"],
+      "tags": [
+        "excel",
+        "spreadsheet",
+        "xlsx",
+        "data"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/xlsx"
@@ -41,7 +56,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
       "description": "Create and edit PowerPoint presentations",
       "category": "productivity",
-      "tags": ["powerpoint", "presentation", "slides", "pptx"],
+      "tags": [
+        "powerpoint",
+        "presentation",
+        "slides",
+        "pptx"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/pptx"
@@ -52,7 +72,13 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
       "description": "Build elaborate HTML artifacts with React and Tailwind CSS",
       "category": "development",
-      "tags": ["react", "html", "web", "frontend", "artifacts"],
+      "tags": [
+        "react",
+        "html",
+        "web",
+        "frontend",
+        "artifacts"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/web-artifacts-builder"
@@ -63,7 +89,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
       "description": "Create beautiful visual designs and posters",
       "category": "creative",
-      "tags": ["design", "art", "poster", "visual"],
+      "tags": [
+        "design",
+        "art",
+        "poster",
+        "visual"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/canvas-design"
@@ -74,7 +105,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
       "description": "Create generative art with p5.js and seeded randomness",
       "category": "creative",
-      "tags": ["art", "generative", "p5js", "creative"],
+      "tags": [
+        "art",
+        "generative",
+        "p5js",
+        "creative"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/algorithmic-art"
@@ -85,7 +121,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
       "description": "Build Model Context Protocol servers and tools",
       "category": "development",
-      "tags": ["mcp", "protocol", "server", "tools"],
+      "tags": [
+        "mcp",
+        "protocol",
+        "server",
+        "tools"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/mcp-builder"
@@ -96,7 +137,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
       "description": "Create, modify, and test agent skills",
       "category": "development",
-      "tags": ["skill", "create", "develop", "test"],
+      "tags": [
+        "skill",
+        "create",
+        "develop",
+        "test"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install anthropics/skills/skills/skill-creator"
@@ -107,7 +153,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
       "description": "Co-author documentation through structured workflows",
       "category": "productivity",
-      "tags": ["docs", "writing", "collaboration", "documentation"],
+      "tags": [
+        "docs",
+        "writing",
+        "collaboration",
+        "documentation"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/doc-coauthoring"
@@ -118,7 +169,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
       "description": "Style artifacts with pre-set or custom themes",
       "category": "creative",
-      "tags": ["theme", "style", "design", "css"],
+      "tags": [
+        "theme",
+        "style",
+        "design",
+        "css"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/theme-factory"
@@ -129,7 +185,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
       "description": "Interact with the Claude API programmatically",
       "category": "development",
-      "tags": ["api", "claude", "anthropic", "llm"],
+      "tags": [
+        "api",
+        "claude",
+        "anthropic",
+        "llm"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/claude-api"
@@ -140,7 +201,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
       "description": "Design and build frontend interfaces",
       "category": "development",
-      "tags": ["frontend", "ui", "design", "web"],
+      "tags": [
+        "frontend",
+        "ui",
+        "design",
+        "web"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/frontend-design"
@@ -151,7 +217,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
       "description": "Apply brand guidelines to content and designs",
       "category": "creative",
-      "tags": ["brand", "guidelines", "style", "identity"],
+      "tags": [
+        "brand",
+        "guidelines",
+        "style",
+        "identity"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/brand-guidelines"
@@ -162,7 +233,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
       "description": "Draft internal communications and announcements",
       "category": "productivity",
-      "tags": ["communications", "email", "announcement", "writing"],
+      "tags": [
+        "communications",
+        "email",
+        "announcement",
+        "writing"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/internal-comms"
@@ -173,7 +249,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
       "description": "Create animated GIFs for Slack",
       "category": "creative",
-      "tags": ["gif", "slack", "animation", "fun"],
+      "tags": [
+        "gif",
+        "slack",
+        "animation",
+        "fun"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/slack-gif-creator"
@@ -184,7 +265,12 @@
       "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
       "description": "Test web applications with automated workflows",
       "category": "development",
-      "tags": ["testing", "qa", "web", "automation"],
+      "tags": [
+        "testing",
+        "qa",
+        "web",
+        "automation"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install anthropics/skills/skills/webapp-testing"
@@ -195,7 +281,12 @@
       "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
       "description": "Deploy applications to Vercel platform",
       "category": "development",
-      "tags": ["deploy", "vercel", "hosting", "ci-cd"],
+      "tags": [
+        "deploy",
+        "vercel",
+        "hosting",
+        "ci-cd"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install vercel-labs/agent-skills/skills/deploy-to-vercel"
@@ -206,7 +297,12 @@
       "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
       "description": "Apply React best practices and patterns",
       "category": "development",
-      "tags": ["react", "best-practices", "frontend", "patterns"],
+      "tags": [
+        "react",
+        "best-practices",
+        "frontend",
+        "patterns"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install vercel-labs/agent-skills/skills/react-best-practices"
@@ -217,7 +313,12 @@
       "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
       "description": "Follow web design guidelines and best practices",
       "category": "development",
-      "tags": ["design", "web", "guidelines", "ui-ux"],
+      "tags": [
+        "design",
+        "web",
+        "guidelines",
+        "ui-ux"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install vercel-labs/agent-skills/skills/web-design-guidelines"
@@ -228,7 +329,12 @@
       "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills",
       "description": "Build React Native mobile applications",
       "category": "development",
-      "tags": ["react-native", "mobile", "ios", "android"],
+      "tags": [
+        "react-native",
+        "mobile",
+        "ios",
+        "android"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install vercel-labs/agent-skills/skills/react-native-skills"
@@ -239,7 +345,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/file-organizer",
       "description": "Organize files by type, date, or custom rules",
       "category": "productivity",
-      "tags": ["files", "organize", "cleanup", "automation"],
+      "tags": [
+        "files",
+        "organize",
+        "cleanup",
+        "automation"
+      ],
       "stars": 0,
       "featured": true,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/file-organizer"
@@ -250,7 +361,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/content-research-writer",
       "description": "Research topics and write content",
       "category": "productivity",
-      "tags": ["research", "writing", "content", "blog"],
+      "tags": [
+        "research",
+        "writing",
+        "content",
+        "blog"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/content-research-writer"
@@ -261,7 +377,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/lead-research-assistant",
       "description": "Research and qualify sales leads",
       "category": "business",
-      "tags": ["sales", "leads", "research", "crm"],
+      "tags": [
+        "sales",
+        "leads",
+        "research",
+        "crm"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/lead-research-assistant"
@@ -272,7 +393,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/invoice-organizer",
       "description": "Organize and manage invoices",
       "category": "business",
-      "tags": ["invoice", "finance", "organize", "accounting"],
+      "tags": [
+        "invoice",
+        "finance",
+        "organize",
+        "accounting"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/invoice-organizer"
@@ -283,7 +409,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/changelog-generator",
       "description": "Generate changelogs from git history",
       "category": "development",
-      "tags": ["changelog", "git", "release", "docs"],
+      "tags": [
+        "changelog",
+        "git",
+        "release",
+        "docs"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/changelog-generator"
@@ -294,7 +425,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/tailored-resume-generator",
       "description": "Generate tailored resumes for job applications",
       "category": "productivity",
-      "tags": ["resume", "cv", "job", "career"],
+      "tags": [
+        "resume",
+        "cv",
+        "job",
+        "career"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/tailored-resume-generator"
@@ -305,7 +441,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/meeting-insights-analyzer",
       "description": "Analyze meeting transcripts and extract insights",
       "category": "productivity",
-      "tags": ["meeting", "transcript", "insights", "analysis"],
+      "tags": [
+        "meeting",
+        "transcript",
+        "insights",
+        "analysis"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/meeting-insights-analyzer"
@@ -316,7 +457,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/video-downloader",
       "description": "Download videos from various platforms",
       "category": "media",
-      "tags": ["video", "download", "media", "youtube"],
+      "tags": [
+        "video",
+        "download",
+        "media",
+        "youtube"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/video-downloader"
@@ -327,7 +473,12 @@
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/main/image-enhancer",
       "description": "Enhance and process images",
       "category": "media",
-      "tags": ["image", "enhance", "photo", "processing"],
+      "tags": [
+        "image",
+        "enhance",
+        "photo",
+        "processing"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ComposioHQ/awesome-claude-skills/image-enhancer"
@@ -336,9 +487,13 @@
       "name": "govisit-search-places",
       "source": "inhotel-io",
       "url": "https://github.com/inhotel-io/govisit-toolkit/tree/main/skills/govisit-search-places",
-      "description": "Search GoVisit places by name or traveler intent, with optional country, destination, or proximity filters.",
+      "description": "Find GoVisit places by name or by what the traveler wants to do. Use it to identify a specific place or build a shortlist within the requested geography. Returns matching places with profile links, the search scope, and any coverage limits.",
       "category": "business",
-      "tags": ["travel", "search", "places"],
+      "tags": [
+        "travel",
+        "search",
+        "places"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-places"
@@ -347,9 +502,13 @@
       "name": "govisit-search-destinations",
       "source": "inhotel-io",
       "url": "https://github.com/inhotel-io/govisit-toolkit/tree/main/skills/govisit-search-destinations",
-      "description": "Search GoVisit destinations by name or traveler intent and return canonical destination codes and URLs.",
+      "description": "Find GoVisit destinations by name or travel intent. Use it to identify the right geographic area before exploring its places, activities, or collections. Returns matching destinations with stable codes, canonical links, and the scope searched.",
       "category": "business",
-      "tags": ["travel", "search", "destinations"],
+      "tags": [
+        "travel",
+        "search",
+        "destinations"
+      ],
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-destinations"
