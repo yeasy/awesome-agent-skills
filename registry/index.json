@@ -361,6 +361,21 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-destinations"
+    },
+    {
+      "name": "giky-product-photo-prop-cleanup",
+      "source": "shisan12323",
+      "url": "https://github.com/shisan12323/giky-api-visual-planner/tree/main/skills/giky-product-photo-prop-cleanup",
+      "description": "Plan product-photo prop cleanup with a live Giky API quote, preserved edges and shadows, and user approval before generation.",
+      "category": "creative",
+      "tags": [
+        "ecommerce",
+        "product-photography",
+        "image-editing"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install shisan12323/giky-api-visual-planner/skills/giky-product-photo-prop-cleanup"
     }
   ]
 }
