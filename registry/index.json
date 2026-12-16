@@ -361,6 +361,22 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install inhotel-io/govisit-toolkit/skills/govisit-search-destinations"
+    },
+    {
+      "name": "ebay-data",
+      "source": "ecom-crawl",
+      "url": "https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data",
+      "description": "Research eBay sold listings and resale prices through the SoldFetch API (account and API key required)",
+      "category": "business",
+      "tags": [
+        "ebay",
+        "ecommerce",
+        "resale",
+        "market-research"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install ecom-crawl/soldfetch-agent-skills/skills/ebay-data"
     }
   ]
 }
