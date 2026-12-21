@@ -377,6 +377,22 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ecom-crawl/soldfetch-agent-skills/skills/ebay-data"
+    },
+    {
+      "name": "lab-result-interpreter",
+      "source": "healthvietnam",
+      "url": "https://github.com/healthvietnam/healthvietnam.com/tree/main/skills/lab-result-interpreter",
+      "description": "Interpret routine and specialty lab panels (HbA1c/eAG, Sampson-NIH lipids, CKD-EPI 2021 eGFR, FIB-4/FLI, HOMA-IR, thyroid) using WHO Asia-Pacific thresholds and optional zero-auth read-only MCP lookups.",
+      "category": "productivity",
+      "tags": [
+        "healthcare",
+        "lab-results",
+        "clinical-tools",
+        "diagnostics"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install healthvietnam/healthvietnam.com/skills/lab-result-interpreter"
     }
   ]
 }
