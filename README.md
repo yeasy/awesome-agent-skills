@@ -79,6 +79,7 @@ Pre-configured packs for common use cases:
 |-------|--------|-------------|---------|
 | lead-research-assistant | composio | Research and qualify sales leads | `ask install ComposioHQ/awesome-claude-skills/lead-research-assistant` |
 | invoice-organizer | composio | Organize and manage invoices | `ask install ComposioHQ/awesome-claude-skills/invoice-organizer` |
+| search-b2b-prospects | leadsets | Find B2B people by title, seniority, country, company size and industry | `ask install leadsets/leadsets-skills/skills/search-b2b-prospects` |
 
 ### Media
 

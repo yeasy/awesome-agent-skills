@@ -377,6 +377,17 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ecom-crawl/soldfetch-agent-skills/skills/ebay-data"
+    },
+    {
+      "name": "search-b2b-prospects",
+      "source": "leadsets",
+      "url": "https://github.com/leadsets/leadsets-skills/tree/main/skills/search-b2b-prospects",
+      "description": "Find B2B people by title, seniority, country, company size and industry with the Leadsets search_people tool",
+      "category": "business",
+      "tags": ["sales", "prospecting", "b2b", "leads"],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install leadsets/leadsets-skills/skills/search-b2b-prospects"
     }
   ]
 }
