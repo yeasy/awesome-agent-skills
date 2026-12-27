@@ -377,6 +377,21 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ecom-crawl/soldfetch-agent-skills/skills/ebay-data"
+    },
+    {
+      "name": "mary4beauty",
+      "source": "Mary4Beauty",
+      "url": "https://github.com/Mary4Beauty/mary4beauty-skills/tree/main/skills/mary4beauty",
+      "description": "Find current treatment prices, first-visit details, directions and booking links for a Fellbach skincare studio.",
+      "category": "business",
+      "tags": [
+        "customer-support",
+        "local-business",
+        "research"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install Mary4Beauty/mary4beauty-skills/skills/mary4beauty"
     }
   ]
 }
