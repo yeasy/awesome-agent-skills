@@ -377,6 +377,23 @@
       "stars": 0,
       "featured": false,
       "install_cmd": "ask install ecom-crawl/soldfetch-agent-skills/skills/ebay-data"
+    },
+    {
+      "name": "compose-migration-preflight",
+      "source": "motsell",
+      "url": "https://github.com/motsell/compose-check/tree/main/skills/compose-migration-preflight",
+      "description": "Compare two operator-sanitized Docker Compose JSON snapshots before moving a service, renaming a project, or splitting a stack. Reports configuration differences only and does not deploy services or verify restored data.",
+      "category": "development",
+      "tags": [
+        "docker",
+        "docker-compose",
+        "migration",
+        "preflight",
+        "devops"
+      ],
+      "stars": 0,
+      "featured": false,
+      "install_cmd": "ask install motsell/compose-check/skills/compose-migration-preflight"
     }
   ]
 }
